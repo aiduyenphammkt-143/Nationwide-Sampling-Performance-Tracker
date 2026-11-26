@@ -7,14 +7,15 @@
 
 This project was developed during the nationwide launch campaign of Nabati Strawberry Wafer at Nabati Vietnam.
 
-As Project Lead, I was responsible for coordinating execution with Sales team and Trade team, monitoring campaign performance, and reporting progress to executive management.
+During the nationwide launch of Nabati Strawberry Wafer, management lacked visibility into sampling execution and post-sampling sales performance.
 
-To automaticcally execute these tasks and accelerate tackles, I developed a Power BI dashboard that synthesize internal sales data, sampling execution and post-sampling sales performance into a single monitoring solution.
+To address this issue, I developed a Power BI monitoring system that integrated sales, sampling execution and reorder performance into a single reporting platform.
 
-The dashboard helped answer two critical questions:
+The dashboard was designed to answer three key business questions:
 
-* Are sales teams executing the sampling program as planned?
-* Is the new product gaining consumer acceptance after sampling activities?
+* Are sales teams executing the sampling program according to plan?
+* How effective are sampling activities in generating sales and reorders?
+* Which regions, distributors, or supervisors require management intervention?
 
 ---
 
@@ -51,6 +52,13 @@ Management needed a reliable way to:
 * Conversion rates were relatively low during the early weeks of the campaign but improved consistently from Week 20 onward across all regions.
 * The South region has the highest share of non-reordering stores (31%) and requires immediate attention.
 
+**KPI Definitions:**
+| KPI | Formula |
+|---|---|
+| Reorder Rate | Reordered Stores / Sampled Stores |
+| Revenue per Event | Sampling Revenue / Events |
+| Conversion Rate | Reordered Stores / Executed Stores |
+
 ### Operational Report
 
 *Due to credentiality, the dashboard can not be shown completely to protect company and personal identity information.*
@@ -69,71 +77,83 @@ Management needed a reliable way to:
 ## 4. Project Workflow
 
 ```text
-1. Marketing launches the sampling program and defines KPIs
+DMS Sales Data
+Sampling Execution Logs
+Store Master Data
 
-        ↓
+      ↓
 
-2. Sales teams load products into registered stores
-   to ensure sufficient stock for sampling activities
+SQL Extraction
 
-        ↓
+      ↓
 
-3. Stores with sufficient stock load are defined to be
-   eligible
+Power Query ETL
 
-        ↓
+      ↓
 
-4. Sales Supervisors execute sampling events
-   and submit execution reports
+Star Schema Modeling
 
-        ↓
+      ↓
 
-4. Marketing consolidates sampling results
-   and tracks post-sampling sales performance
+DAX KPI Layer
 
-        ↓
+      ↓
 
-5. Dashboard monitors:
-
-   - Execution progress
-   - Sampling effectiveness
-   - Sales uplift after sampling
-   - Regional performance gaps
-
-        ↓
-
-6. Marketing follows up delayed teams,
-   tracks post-performance, and reports results to executive leadership
+Executive Dashboard
+Operational Dashboard
 ```
 
 ---
 
-## 5. Key Capabilities
+## 5. Analytical Features
 
-* Track sampling execution progress against KPI
-* Monitor event-level effectiveness:
-    * Samples distributed
-    * Orders generated
-    * Conversion rate
-    * Revenue
-* Monitor performance from Region → Area → Distributor
-* Drill down to Sales Supervisor level
-* Flag underperforming teams for follow-up
-* Support weekly executive reporting
+* KPI Monitoring
+* Geographic Performance Analysis
+* Reorder Conversion Tracking
+* Sales Uplift Measurement
+* Root Cause Identification
+* Supervisor-Level Drillthrough
 
 ---
 
 ## 6. Business Impacts
 
-* Ensured the sampling program was executed consistently across the organization and aligned with the product launch strategy
-* Increased transparency and accountability from Region Manager to frontline Sales Supervisor
-* Enabled sales leadership to use fact-based performance data to follow up and correct underperforming teams
-* Provided early signals on consumer acceptance of the new product through post-sampling sales tracking
+* Consolidated nationwide sampling execution and post-sampling sales performance into a single reporting platform.
+* Enabled management to monitor campaign progress across 100+ distributor sales teams, 13 areas, and 3 regions through standardized KPI tracking.
+* Reduced manual effort required for weekly campaign performance consolidation and executive reporting.
+* Improved visibility into underperforming regions, distributors, and stores, enabling faster field follow-up actions.
+* Quantified client adoption through post-sampling reorder tracking, providing objective evidence of product acceptance after trial.
 
 ---
 
 ## 7. Techical stacks
 
-* **ETL:** Data Query by SQL, Data Clean & Formatting (M-language)
-* Data Modeling & Data Schema
-* Visualization: Power BI, DAX language
+### Data Extraction & Transformation
+
+* SQL for data extraction and business-rule filtering
+* Power Query (M Language) for cleaning, transformation, and data preparation
+
+### Data Modeling
+
+* Relational data modeling for integrating sales, sampling execution, and KPI tracking datasets
+* Business metric standardization for executive reporting
+
+### Analytics & KPI Layer
+* DAX measures for:
+  * Sampling Completion Rate
+  * Revenue per Event
+  * Reorder Rate
+  * Conversion Rate
+  * Target Achievement %
+
+### Visualization & Reporting
+
+* Executive dashboard for management reporting
+* Operational dashboard for performance monitoring and action tracking
+* Multi-level drill-down: Region → Area → Distributor → Sales Supervisor
+
+### Tools
+* SQL
+* Power BI
+* Power Query (M)
+* DAX
