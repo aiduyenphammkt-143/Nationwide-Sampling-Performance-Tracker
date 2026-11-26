@@ -1,15 +1,15 @@
-# Sales Sampling Performance Dashboard
-Built a scalable performance-tracking solution that helped ensure consistent execution of a nationwide product sampling campaign, supported weekly executive decision-making, and enabled proactive intervention for underperforming sales teams.
+# Sales Sampling Performance Dashboard (Real Project)
+
 
 ---
 
-## Overview
+## 1. Business Context & Analytical questions
 
 This project was developed during the nationwide launch campaign of Nabati Strawberry Wafer at Nabati Vietnam.
 
-As Project Lead, I was responsible for coordinating execution with Sales teams, monitoring campaign performance, and reporting progress to executive management.
+As Project Lead, I was responsible for coordinating execution with Sales team and Trade team, monitoring campaign performance, and reporting progress to executive management.
 
-To support these activities, I developed a Power BI dashboard that consolidated sampling execution and post-sampling sales performance into a single monitoring solution.
+To automaticcally execute these tasks and accelerate tackles, I developed a Power BI dashboard that synthesize internal sales data, sampling execution and post-sampling sales performance into a single monitoring solution.
 
 The dashboard helped answer two critical questions:
 
@@ -18,7 +18,7 @@ The dashboard helped answer two critical questions:
 
 ---
 
-## Business Challenge
+## 2. Business Challenges
 
 The company launched a large-scale sampling program to introduce a new product to consumers.
 
@@ -37,37 +37,13 @@ Management needed a reliable way to:
 
 ---
 
-## ⚡ Solution
+## 3. Executive Summary & Implications
 
-Developed a Power BI dashboard as the single source of truth for project monitoring and performance evaluation.
+### Executive Report
 
-### Key Capabilities
+<img src='./dashboard images/Executive Dashboard.png' width=800>
 
-* Track sampling execution progress against KPI
-* Monitor event-level effectiveness:
-    * Samples distributed
-    * Orders generated
-    * Conversion rate
-    * Revenue
-* Monitor performance from Region → Area → Distributor
-* Drill down to Sales Supervisor level
-* Flag underperforming teams for follow-up
-* Support weekly executive reporting
-
-### Business Impacts
-
-* Ensured the sampling program was executed consistently across the organization and aligned with the product launch strategy
-* Increased transparency and accountability from Region Manager to frontline Sales Supervisor
-* Enabled sales leadership to use fact-based performance data to follow up and correct underperforming teams
-* Provided early signals on consumer acceptance of the new product through post-sampling sales tracking
-
----
-
-## Executive Dashboard
-
-<img src='./dashboard images/Executive Dashboard.png' width=1200>
-
-**Key takeaways:**
+**Key Implications:**
 
 * Sampling progress reached 92% of the nationwide target.
 * Average revenue per event exceeded target, achieving 106% of KPI.
@@ -75,21 +51,39 @@ Developed a Power BI dashboard as the single source of truth for project monitor
 * Conversion rates were relatively low during the early weeks of the campaign but improved consistently from Week 20 onward across all regions.
 * The South region has the highest share of non-reordering stores (31%) and requires immediate attention.
 
+### Operational Report
+
+*Due to credentiality, the dashboard can not be shown completely to protect company and personal identity information.*
+
+<img src='dashboard images/Operational Tracker.png' width=800>
+
+**Key Implications:**
+
+* Only 43% of registered stores (88/203) completed sampling activities, indicating that execution coverage remains the primary constraint to scaling consumer reach.
+* Among executed stores, 87% generated repeat purchases, suggesting strong consumer acceptance once product trial was successfully delivered.
+* Average Strawberry sales reached 1.34M VND/store, exceeding the target by 48%, while Pie sales exceeded target by 18%, validating the commercial effectiveness of the sampling model.
+* Despite strong store-level performance, 13% of sampled stores (43 stores) had not reordered after an average of 7 weeks, representing the highest-priority group for field follow-up and root-cause investigation.
+
 ---
 
-## Project Workflow
+## 4. Project Workflow
 
 ```text
 1. Marketing launches the sampling program and defines KPIs
 
         ↓
 
-2. Sales teams load products into selected stores
+2. Sales teams load products into registered stores
    to ensure sufficient stock for sampling activities
 
         ↓
 
-3. Sales Supervisors execute sampling events
+3. Stores with sufficient stock load are defined to be
+   eligible
+
+        ↓
+
+4. Sales Supervisors execute sampling events
    and submit execution reports
 
         ↓
@@ -114,8 +108,32 @@ Developed a Power BI dashboard as the single source of truth for project monitor
 
 ---
 
-## 🛠 Tools
+## 5. Key Capabilities
 
-- Power BI
-- Power Query (M-language)
-- Excel
+* Track sampling execution progress against KPI
+* Monitor event-level effectiveness:
+    * Samples distributed
+    * Orders generated
+    * Conversion rate
+    * Revenue
+* Monitor performance from Region → Area → Distributor
+* Drill down to Sales Supervisor level
+* Flag underperforming teams for follow-up
+* Support weekly executive reporting
+
+---
+
+## 6. Business Impacts
+
+* Ensured the sampling program was executed consistently across the organization and aligned with the product launch strategy
+* Increased transparency and accountability from Region Manager to frontline Sales Supervisor
+* Enabled sales leadership to use fact-based performance data to follow up and correct underperforming teams
+* Provided early signals on consumer acceptance of the new product through post-sampling sales tracking
+
+---
+
+## 7. Techical stacks
+
+* **ETL:** Data Query by SQL, Data Clean & Formatting (M-language)
+* Data Modeling & Data Schema
+* Visualization: Power BI, DAX language
