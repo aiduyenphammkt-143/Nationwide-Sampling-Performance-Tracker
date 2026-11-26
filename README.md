@@ -59,8 +59,8 @@ While execution reached 92% of plan, stores that completed sampling achieved an 
 | KPI | Formula |
 |---|---|
 | Reorder Rate | Reordered Stores / Sampled Stores |
-| Revenue per Event | Sampling Revenue / Events |
-| Conversion Rate | Reordered Stores / Executed Stores |
+| Avg Revenue | Sampling Revenue / Events |
+| Conversion Rate | Bills / Samples |
 
 ### Operational Report
 
