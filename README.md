@@ -52,7 +52,10 @@ Management needed a reliable way to:
 * Conversion rates were relatively low during the early weeks of the campaign but improved consistently from Week 20 onward across all regions.
 * The South region has the highest share of non-reordering stores (31%) and requires immediate attention.
 
+While execution reached 92% of plan, stores that completed sampling achieved an 87% reorder rate, highlighting execution coverage as the primary bottleneck rather than product acceptance.
+
 **KPI Definitions:**
+
 | KPI | Formula |
 |---|---|
 | Reorder Rate | Reordered Stores / Sampled Stores |
@@ -91,11 +94,7 @@ Power Query ETL
 
       ↓
 
-Star Schema Modeling
-
-      ↓
-
-DAX KPI Layer
+Data Modeling & KPI Standardization
 
       ↓
 
